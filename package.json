@@ -1,0 +1,14 @@
+{
+  "name": "count-migration-tieout",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Unofficial demo: QuickBooks to COUNT migration tie-out engine",
+  "scripts": {
+    "postinstall": "npm --prefix web install --no-audit --no-fund",
+    "dev": "npm --prefix web run dev",
+    "build": "npm --prefix web run build",
+    "test": "python3 -m unittest discover -s engine/tests",
+    "eval": "python3 engine/eval.py",
+    "check": "python3 -m unittest discover -s engine/tests && python3 engine/eval.py --assert && npm --prefix web run build"
+  }
+}

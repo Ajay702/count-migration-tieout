@@ -1,0 +1,238 @@
+{
+ "data": [
+  {
+   "id": "00000000-0000-4000-8000-000000001000",
+   "name": "Cash on hand",
+   "accountNumber": "1000",
+   "type": "Assets",
+   "status": "active",
+   "currency": "EUR",
+   "systemBalance": "-12150.18"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000001010",
+   "name": "Operating bank account",
+   "accountNumber": "1010",
+   "type": "Assets",
+   "status": "active",
+   "currency": "EUR",
+   "systemBalance": "-38656.47"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000001200",
+   "name": "Accounts receivable",
+   "accountNumber": "1200",
+   "type": "Assets",
+   "status": "active",
+   "currency": "EUR",
+   "systemBalance": "3734.10"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000001350",
+   "name": "Input tax receivable",
+   "accountNumber": "1350",
+   "type": "Assets",
+   "status": "active",
+   "currency": "EUR",
+   "systemBalance": "12848.71"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000001400",
+   "name": "Prepaid expenses",
+   "accountNumber": "1400",
+   "type": "Assets",
+   "status": "active",
+   "currency": "EUR",
+   "systemBalance": "0.00"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000002000",
+   "name": "Accounts payable",
+   "accountNumber": "2000",
+   "type": "Liabilities",
+   "status": "active",
+   "currency": "EUR",
+   "systemBalance": "-30327.58"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000002200",
+   "name": "Sales tax payable",
+   "accountNumber": "2200",
+   "type": "Liabilities",
+   "status": "active",
+   "currency": "EUR",
+   "systemBalance": "-2074.17"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000002400",
+   "name": "Accrued liabilities",
+   "accountNumber": "2400",
+   "type": "Liabilities",
+   "status": "active",
+   "currency": "EUR",
+   "systemBalance": "0.00"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000003000",
+   "name": "Opening balance equity",
+   "accountNumber": "3000",
+   "type": "Equity",
+   "status": "active",
+   "currency": "EUR",
+   "systemBalance": "0.00"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000003200",
+   "name": "Retained earnings",
+   "accountNumber": "3200",
+   "type": "Equity",
+   "status": "active",
+   "currency": "EUR",
+   "systemBalance": "0.00"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000004000",
+   "name": "Sales",
+   "accountNumber": "4000",
+   "type": "Income",
+   "status": "active",
+   "currency": "EUR",
+   "systemBalance": "-10916.47"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000004900",
+   "name": "Other income",
+   "accountNumber": "4900",
+   "type": "Income",
+   "status": "active",
+   "currency": "EUR",
+   "systemBalance": "0.00"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000005000",
+   "name": "Cost of goods sold",
+   "accountNumber": "5000",
+   "type": "Expenses",
+   "status": "active",
+   "currency": "EUR",
+   "systemBalance": "67626.50"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000006000",
+   "name": "Payroll",
+   "accountNumber": "6000",
+   "type": "Expenses",
+   "status": "active",
+   "currency": "EUR",
+   "systemBalance": "9915.56"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000006010",
+   "name": "Payroll taxes",
+   "accountNumber": "6010",
+   "type": "Expenses",
+   "status": "active",
+   "currency": "EUR",
+   "systemBalance": "0.00"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000006100",
+   "name": "Rent",
+   "accountNumber": "6100",
+   "type": "Expenses",
+   "status": "active",
+   "currency": "EUR",
+   "systemBalance": "0.00"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000006110",
+   "name": "Utilities",
+   "accountNumber": "6110",
+   "type": "Expenses",
+   "status": "active",
+   "currency": "EUR",
+   "systemBalance": "0.00"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000006120",
+   "name": "Cleaning",
+   "accountNumber": "6120",
+   "type": "Expenses",
+   "status": "active",
+   "currency": "EUR",
+   "systemBalance": "0.00"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000006130",
+   "name": "Repairs and maintenance",
+   "accountNumber": "6130",
+   "type": "Expenses",
+   "status": "active",
+   "currency": "EUR",
+   "systemBalance": "0.00"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000006200",
+   "name": "Insurance",
+   "accountNumber": "6200",
+   "type": "Expenses",
+   "status": "active",
+   "currency": "EUR",
+   "systemBalance": "0.00"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000006300",
+   "name": "Vehicle expenses",
+   "accountNumber": "6300",
+   "type": "Expenses",
+   "status": "active",
+   "currency": "EUR",
+   "systemBalance": "0.00"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000006400",
+   "name": "Advertising",
+   "accountNumber": "6400",
+   "type": "Expenses",
+   "status": "active",
+   "currency": "EUR",
+   "systemBalance": "0.00"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000006500",
+   "name": "Packaging",
+   "accountNumber": "6500",
+   "type": "Expenses",
+   "status": "active",
+   "currency": "EUR",
+   "systemBalance": "0.00"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000006600",
+   "name": "Office supplies",
+   "accountNumber": "6600",
+   "type": "Expenses",
+   "status": "active",
+   "currency": "EUR",
+   "systemBalance": "0.00"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000006700",
+   "name": "Legal and professional fees",
+   "accountNumber": "6700",
+   "type": "Expenses",
+   "status": "active",
+   "currency": "EUR",
+   "systemBalance": "0.00"
+  },
+  {
+   "id": "00000000-0000-4000-8000-000000006900",
+   "name": "Prior-period adjustments",
+   "accountNumber": "6900",
+   "type": "Expenses",
+   "status": "active",
+   "currency": "EUR",
+   "systemBalance": "0.00"
+  }
+ ]
+}

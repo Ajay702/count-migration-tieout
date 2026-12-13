@@ -1,0 +1,771 @@
+{
+ "generated": "2026-12-13",
+ "targets": {
+  "recall_overall": 0.95,
+  "recall_per_type": 0.95,
+  "precision": 0.9,
+  "explained": 0.999,
+  "clean_findings": 0,
+  "runtime_s": 60.0,
+  "inspect_reduction": 50.0
+ },
+ "summary": {
+  "seeds": 5,
+  "faults": 1000,
+  "recall": 0.994,
+  "recall_ci": [
+   0.9869716557675544,
+   0.9972473684290918
+  ],
+  "recall_by_seed": {
+   "mean": 0.994,
+   "sd": 0.006519202405202654
+  },
+  "detection": 1.0,
+  "detection_ci": [
+   0.9961731014136095,
+   1.0
+  ],
+  "equiv_recall": 0.999,
+  "equiv_recall_ci": [
+   0.9943572970398398,
+   0.9998234581709429
+  ],
+  "precision": 0.999,
+  "precision_ci": [
+   0.9943572970398398,
+   0.9998234581709429
+  ],
+  "findings": 1000,
+  "false_findings": 1,
+  "explained": {
+   "mean": 1.0,
+   "sd": 0.0
+  },
+  "explained_min": 1.0,
+  "after_fix_nonzero_cells": 0,
+  "after_fix_all_certified": true,
+  "clean_findings": 0,
+  "clean_all_certified": true,
+  "clean_entries": 1296168,
+  "baseline_inspect_per_fault": {
+   "mean": 1007.162,
+   "sd": 14.452120346163758
+  },
+  "engine_inspect_per_fault": {
+   "mean": 1.75,
+   "sd": 0.0
+  },
+  "inspect_reduction": 575.5211428571429,
+  "baseline_visible": {
+   "mean": 0.996,
+   "sd": 0.005477225575051666
+  },
+  "baseline_hidden_total": 4,
+  "baseline_flagged_cells": {
+   "mean": 189,
+   "sd": 4.183300132670378
+  },
+  "runtime_s": {
+   "mean": 1.5464811915968313,
+   "sd": 0.10290135922680341
+  },
+  "runtime_max_s": 1.6251771669922164,
+  "per_type": {
+   "missing": {
+    "n": 125,
+    "detected": 125,
+    "exact": 125,
+    "equiv": 125,
+    "recall": 1.0,
+    "recall_ci": [
+     0.9701835432034374,
+     1.0
+    ],
+    "detection": 1.0,
+    "detection_ci": [
+     0.9701835432034374,
+     1.0
+    ],
+    "recall_by_seed": {
+     "mean": 1.0,
+     "sd": 0.0
+    }
+   },
+   "duplicate": {
+    "n": 125,
+    "detected": 125,
+    "exact": 121,
+    "equiv": 125,
+    "recall": 0.968,
+    "recall_ci": [
+     0.9206047331342568,
+     0.9874870633041606
+    ],
+    "detection": 1.0,
+    "detection_ci": [
+     0.9701835432034374,
+     1.0
+    ],
+    "recall_by_seed": {
+     "mean": 0.968,
+     "sd": 0.03346640106136301
+    }
+   },
+   "wrong_account": {
+    "n": 125,
+    "detected": 125,
+    "exact": 125,
+    "equiv": 125,
+    "recall": 1.0,
+    "recall_ci": [
+     0.9701835432034374,
+     1.0
+    ],
+    "detection": 1.0,
+    "detection_ci": [
+     0.9701835432034374,
+     1.0
+    ],
+    "recall_by_seed": {
+     "mean": 1.0,
+     "sd": 0.0
+    }
+   },
+   "sign_flip": {
+    "n": 125,
+    "detected": 125,
+    "exact": 124,
+    "equiv": 125,
+    "recall": 0.992,
+    "recall_ci": [
+     0.956074165232081,
+     0.9985864412801013
+    ],
+    "detection": 1.0,
+    "detection_ci": [
+     0.9701835432034374,
+     1.0
+    ],
+    "recall_by_seed": {
+     "mean": 0.992,
+     "sd": 0.017888543819998333
+    }
+   },
+   "transposition": {
+    "n": 125,
+    "detected": 125,
+    "exact": 125,
+    "equiv": 125,
+    "recall": 1.0,
+    "recall_ci": [
+     0.9701835432034374,
+     1.0
+    ],
+    "detection": 1.0,
+    "detection_ci": [
+     0.9701835432034374,
+     1.0
+    ],
+    "recall_by_seed": {
+     "mean": 1.0,
+     "sd": 0.0
+    }
+   },
+   "period_shift": {
+    "n": 125,
+    "detected": 125,
+    "exact": 124,
+    "equiv": 124,
+    "recall": 0.992,
+    "recall_ci": [
+     0.956074165232081,
+     0.9985864412801013
+    ],
+    "detection": 1.0,
+    "detection_ci": [
+     0.9701835432034374,
+     1.0
+    ],
+    "recall_by_seed": {
+     "mean": 0.992,
+     "sd": 0.017888543819998333
+    }
+   },
+   "rounding": {
+    "n": 125,
+    "detected": 125,
+    "exact": 125,
+    "equiv": 125,
+    "recall": 1.0,
+    "recall_ci": [
+     0.9701835432034374,
+     1.0
+    ],
+    "detection": 1.0,
+    "detection_ci": [
+     0.9701835432034374,
+     1.0
+    ],
+    "recall_by_seed": {
+     "mean": 1.0,
+     "sd": 0.0
+    }
+   },
+   "ob_plug": {
+    "n": 125,
+    "detected": 125,
+    "exact": 125,
+    "equiv": 125,
+    "recall": 1.0,
+    "recall_ci": [
+     0.9701835432034374,
+     1.0
+    ],
+    "detection": 1.0,
+    "detection_ci": [
+     0.9701835432034374,
+     1.0
+    ],
+    "recall_by_seed": {
+     "mean": 1.0,
+     "sd": 0.0
+    }
+   }
+  },
+  "misses": [
+   {
+    "seed": 2,
+    "fault": "F163",
+    "type": "duplicate",
+    "source": "C-1366",
+    "memo": "Watering Can",
+    "date": "2023-08-21",
+    "reported_as": "C-773",
+    "why": "source entry has an identical twin (same date, amounts, memo, no surviving doc number)"
+   },
+   {
+    "seed": 3,
+    "fault": "F111",
+    "type": "period_shift",
+    "source": "AC-4448",
+    "memo": "Shovel",
+    "date": "2024-11-28",
+    "reported_as": null,
+    "why": "not reported"
+   },
+   {
+    "seed": 3,
+    "fault": "F160",
+    "type": "duplicate",
+    "source": "AB-4783",
+    "memo": "Garden Shears",
+    "date": "2024-06-21",
+    "reported_as": "AB-4136",
+    "why": "source entry has an identical twin (same date, amounts, memo, no surviving doc number)"
+   },
+   {
+    "seed": 3,
+    "fault": "F169",
+    "type": "duplicate",
+    "source": "AH-1304",
+    "memo": "Leaf Blower",
+    "date": "2024-07-24",
+    "reported_as": "AE-4857",
+    "why": "source entry has an identical twin (same date, amounts, memo, no surviving doc number)"
+   },
+   {
+    "seed": 4,
+    "fault": "F020",
+    "type": "sign_flip",
+    "source": "C-637",
+    "memo": "Rake",
+    "date": "2023-01-02",
+    "reported_as": "C-658",
+    "why": "source entry has an identical twin (same date, amounts, memo, no surviving doc number)"
+   },
+   {
+    "seed": 4,
+    "fault": "F158",
+    "type": "duplicate",
+    "source": "AA-9128",
+    "memo": "Watering Can",
+    "date": "2024-05-28",
+    "reported_as": "AA-7668",
+    "why": "source entry has an identical twin (same date, amounts, memo, no surviving doc number)"
+   }
+  ],
+  "ablation_no_order": {
+   "recall": 0.93,
+   "recall_ci": [
+    0.912484997993282,
+    0.9442238692224224
+   ],
+   "false_findings": 23,
+   "clean_findings": 19
+  }
+ },
+ "seeds": [
+  {
+   "seed": 1,
+   "faults": 200,
+   "per_type": {
+    "missing": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "duplicate": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "wrong_account": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "sign_flip": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "transposition": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "period_shift": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "rounding": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "ob_plug": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    }
+   },
+   "findings": 200,
+   "false_findings": 0,
+   "explained": 1.0,
+   "explained_typed": 1.0,
+   "variance_cells_before": 191,
+   "abs_variance_before": 16936026,
+   "after_fix_nonzero_cells": 0,
+   "after_fix_open_findings": 0,
+   "after_fix_certified": true,
+   "corrections_posted": 225,
+   "clean_findings": 0,
+   "clean_certified": true,
+   "clean_benign": {
+    "jitter": 1924,
+    "split": 3081,
+    "ref_dropped": 41267,
+    "memo_changed": 5000,
+    "consolidated": 32
+   },
+   "baseline_flagged_cells": 191,
+   "baseline_entries_to_inspect": 201564,
+   "baseline_faults_visible": 198,
+   "baseline_faults_hidden": 2,
+   "engine_entries_cited": 350,
+   "runtime_s": 1.3720259999972768,
+   "runtime_with_retie_s": 10.25625749999017,
+   "api_rows": 259277,
+   "api_balance_gaps": 0,
+   "match_stats": {
+    "exact_pairs": 97524,
+    "candidate_pairs_scored": 206973,
+    "admitted_edges": 18483,
+    "components": 1612,
+    "largest_component": 118,
+    "consolidations": 38,
+    "assigned_pairs": 4789
+   }
+  },
+  {
+   "seed": 2,
+   "faults": 200,
+   "per_type": {
+    "missing": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "duplicate": {
+     "n": 25,
+     "detected": 25,
+     "exact": 24,
+     "equiv": 25
+    },
+    "wrong_account": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "sign_flip": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "transposition": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "period_shift": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "rounding": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "ob_plug": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    }
+   },
+   "findings": 200,
+   "false_findings": 0,
+   "explained": 1.0,
+   "explained_typed": 1.0,
+   "variance_cells_before": 184,
+   "abs_variance_before": 16048434,
+   "after_fix_nonzero_cells": 0,
+   "after_fix_open_findings": 0,
+   "after_fix_certified": true,
+   "corrections_posted": 225,
+   "clean_findings": 0,
+   "clean_certified": true,
+   "clean_benign": {
+    "jitter": 1934,
+    "split": 3081,
+    "ref_dropped": 40896,
+    "memo_changed": 5181,
+    "consolidated": 47
+   },
+   "baseline_flagged_cells": 184,
+   "baseline_entries_to_inspect": 196831,
+   "baseline_faults_visible": 200,
+   "baseline_faults_hidden": 0,
+   "engine_entries_cited": 350,
+   "runtime_s": 1.6251771669922164,
+   "runtime_with_retie_s": 11.531144207998295,
+   "api_rows": 259208,
+   "api_balance_gaps": 0,
+   "match_stats": {
+    "exact_pairs": 97510,
+    "candidate_pairs_scored": 216064,
+    "admitted_edges": 17639,
+    "components": 1639,
+    "largest_component": 148,
+    "consolidations": 53,
+    "assigned_pairs": 4765
+   }
+  },
+  {
+   "seed": 3,
+   "faults": 200,
+   "per_type": {
+    "missing": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "duplicate": {
+     "n": 25,
+     "detected": 25,
+     "exact": 23,
+     "equiv": 25
+    },
+    "wrong_account": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "sign_flip": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "transposition": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "period_shift": {
+     "n": 25,
+     "detected": 25,
+     "exact": 24,
+     "equiv": 24
+    },
+    "rounding": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "ob_plug": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    }
+   },
+   "findings": 200,
+   "false_findings": 1,
+   "explained": 1.0,
+   "explained_typed": 1.0,
+   "variance_cells_before": 188,
+   "abs_variance_before": 18372256,
+   "after_fix_nonzero_cells": 0,
+   "after_fix_open_findings": 0,
+   "after_fix_certified": true,
+   "corrections_posted": 225,
+   "clean_findings": 0,
+   "clean_certified": true,
+   "clean_benign": {
+    "jitter": 1973,
+    "split": 3017,
+    "ref_dropped": 41051,
+    "memo_changed": 5156,
+    "consolidated": 47
+   },
+   "baseline_flagged_cells": 188,
+   "baseline_entries_to_inspect": 200997,
+   "baseline_faults_visible": 200,
+   "baseline_faults_hidden": 0,
+   "engine_entries_cited": 350,
+   "runtime_s": 1.5994558329985011,
+   "runtime_with_retie_s": 11.713678957996308,
+   "api_rows": 259120,
+   "api_balance_gaps": 0,
+   "match_stats": {
+    "exact_pairs": 97573,
+    "candidate_pairs_scored": 198118,
+    "admitted_edges": 17048,
+    "components": 1673,
+    "largest_component": 105,
+    "consolidations": 46,
+    "assigned_pairs": 4709
+   }
+  },
+  {
+   "seed": 4,
+   "faults": 200,
+   "per_type": {
+    "missing": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "duplicate": {
+     "n": 25,
+     "detected": 25,
+     "exact": 24,
+     "equiv": 25
+    },
+    "wrong_account": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "sign_flip": {
+     "n": 25,
+     "detected": 25,
+     "exact": 24,
+     "equiv": 25
+    },
+    "transposition": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "period_shift": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "rounding": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "ob_plug": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    }
+   },
+   "findings": 200,
+   "false_findings": 0,
+   "explained": 1.0,
+   "explained_typed": 1.0,
+   "variance_cells_before": 195,
+   "abs_variance_before": 15869830,
+   "after_fix_nonzero_cells": 0,
+   "after_fix_open_findings": 0,
+   "after_fix_certified": true,
+   "corrections_posted": 225,
+   "clean_findings": 0,
+   "clean_certified": true,
+   "clean_benign": {
+    "jitter": 1907,
+    "split": 3077,
+    "ref_dropped": 40831,
+    "memo_changed": 5123,
+    "consolidated": 55
+   },
+   "baseline_flagged_cells": 195,
+   "baseline_entries_to_inspect": 203822,
+   "baseline_faults_visible": 200,
+   "baseline_faults_hidden": 0,
+   "engine_entries_cited": 350,
+   "runtime_s": 1.5362071249983273,
+   "runtime_with_retie_s": 11.245815249989391,
+   "api_rows": 259320,
+   "api_balance_gaps": 0,
+   "match_stats": {
+    "exact_pairs": 97696,
+    "candidate_pairs_scored": 186910,
+    "admitted_edges": 16671,
+    "components": 1656,
+    "largest_component": 80,
+    "consolidations": 40,
+    "assigned_pairs": 4609
+   }
+  },
+  {
+   "seed": 5,
+   "faults": 200,
+   "per_type": {
+    "missing": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "duplicate": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "wrong_account": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "sign_flip": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "transposition": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "period_shift": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "rounding": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    },
+    "ob_plug": {
+     "n": 25,
+     "detected": 25,
+     "exact": 25,
+     "equiv": 25
+    }
+   },
+   "findings": 200,
+   "false_findings": 0,
+   "explained": 1.0,
+   "explained_typed": 1.0,
+   "variance_cells_before": 187,
+   "abs_variance_before": 17113496,
+   "after_fix_nonzero_cells": 0,
+   "after_fix_open_findings": 0,
+   "after_fix_certified": true,
+   "corrections_posted": 225,
+   "clean_findings": 0,
+   "clean_certified": true,
+   "clean_benign": {
+    "jitter": 1930,
+    "split": 2972,
+    "ref_dropped": 40762,
+    "memo_changed": 5023,
+    "consolidated": 50
+   },
+   "baseline_flagged_cells": 187,
+   "baseline_entries_to_inspect": 203948,
+   "baseline_faults_visible": 198,
+   "baseline_faults_hidden": 2,
+   "engine_entries_cited": 350,
+   "runtime_s": 1.5995398329978343,
+   "runtime_with_retie_s": 11.703038666004431,
+   "api_rows": 259243,
+   "api_balance_gaps": 0,
+   "match_stats": {
+    "exact_pairs": 97375,
+    "candidate_pairs_scored": 219237,
+    "admitted_edges": 18434,
+    "components": 1639,
+    "largest_component": 102,
+    "consolidations": 52,
+    "assigned_pairs": 4900
+   }
+  }
+ ],
+ "dataset": {
+  "name": "DIB General Ledger Data",
+  "file": "journal_entries_4203.csv",
+  "record": "https://zenodo.org/records/22014653",
+  "licence": "CC BY 4.0"
+ }
+}

@@ -1,0 +1,16 @@
+Journal
+Trading Company GmbH
+"January 1, 2023 - December 31, 2024"
+
+Date,Transaction Type,Num,Name,Memo/Description,Account,Debit,Credit
+05/31/2023,Bill,A-1,Garden supplier,Rake,3400 Cost of merchandise,112.42,
+,,,,Rake,1576 Deductible input tax 19%,21.36,
+,,,,Rake,1600 Trade payables,,133.78
+,,,,,,133.78,133.78
+01/26/2023,Bill,A-2,Garden supplier,Lawn Mower,3400 Cost of merchandise,934.00,
+,,,,Lawn Mower,1576 Deductible input tax 19%,177.46,
+,,,,Lawn Mower,1600 Trade payables,,"1,111.46"
+,,,,,,"1,111.46","1,111.46"
+01/31/2023,Journal Entry,X-1,,Salary Max January,4120 Salaries,"2,051.42",
+,,,,Salary Max January,1100 Bank (Postbank),,"2,051.42"
+,,,,,,"2,051.42","2,051.42"

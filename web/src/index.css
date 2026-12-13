@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@import "@fontsource/ibm-plex-sans/400.css";
+@import "@fontsource/ibm-plex-sans/500.css";
+@import "@fontsource/ibm-plex-sans/600.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+
+@theme {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --color-ink: #16181d;
+  --color-muted: #5d6370;
+  --color-faint: #8a8f99;
+  --color-line: #e3e1dc;
+  --color-paper: #fbfaf7;
+  --color-panel: #ffffff;
+  --color-accent: #0f5e9c;
+  --color-accent-soft: #e8f0f7;
+  --color-bad: #a3402c;
+  --color-bad-soft: #f6ebe7;
+  --color-good: #2f6b45;
+  --color-good-soft: #e9f2ec;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+}
+
+html { background: var(--color-paper); color: var(--color-ink); }
+body { font-family: var(--font-sans); font-size: 15px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+.num { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+::selection { background: var(--color-accent-soft); }
